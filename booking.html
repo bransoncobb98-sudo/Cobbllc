@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Training | Cobb Strategic Leadership &amp; Behavior Services LLC</title>
+  <link rel="canonical" href="https://www.cobbllc.net/booking.html">
+  <meta name="description" content="Book a training, workshop, or consultation with Cobb Strategic Leadership & Behavior Services. Tell us about your team and goals.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Cobb Strategic Leadership and Behavior Services home">
+        <img class="brand-logo" src="assets/cobb-logo.svg" width="970" height="628" alt="Cobb Strategic — Leadership &amp; Behavior Solutions LLC">
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="booking.html" aria-current="page">Booking</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="btn btn--primary btn--small nav-cta" href="booking.html">Book a training</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Booking</span>
+        </nav>
+        <p class="eyebrow">Booking inquiry</p>
+        <h1>Let's build the right training for your team.</h1>
+        <p class="lead">Tell us about your organization, your goals, and the people you want to support. We will follow up by email to talk through options.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-grid">
+        <aside class="booking-aside">
+          <p class="eyebrow">What happens next</p>
+          <h2>Start with a conversation.</h2>
+          <p class="lead">Share a few details and we will help you choose the right focus, format, and scope. There is no obligation and no one-size-fits-all package.</p>
+
+          <ul class="aside-list">
+            <li>
+              <span class="step-dot" aria-hidden="true">1</span>
+              <span>Tell us about your team, your goals, and the challenge you want to address.</span>
+            </li>
+            <li>
+              <span class="step-dot" aria-hidden="true">2</span>
+              <span>We follow up by email to clarify needs and answer questions.</span>
+            </li>
+            <li>
+              <span class="step-dot" aria-hidden="true">3</span>
+              <span>We recommend a training plan, format, and next step.</span>
+            </li>
+          </ul>
+
+          <div class="contact-card">
+            <h3>Prefer email?</h3>
+            <p>Write to <a href="mailto:bransoncobb@cobbllc.net">bransoncobb@cobbllc.net</a>.</p>
+            <p><strong>Who we serve:</strong> K-12 schools and districts, non-profits and community organizations, private companies and industry, and individual leaders.</p>
+            <p><strong>Service area:</strong> Based in Texas. In-person training across Texas; virtual sessions anywhere.</p>
+          </div>
+        </aside>
+
+        <div class="form-card">
+          <h2>Booking inquiry</h2>
+          <p class="form-intro">Fields marked with * are required. We will use your details only to respond to this inquiry.</p>
+
+          <form action="https://formsubmit.co/bransoncobb@cobbllc.net" method="POST" data-form="booking">
+            <input type="hidden" name="_subject" value="New booking inquiry from cobbllc.net">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://www.cobbllc.net/thank-you.html">
+            <input type="hidden" name="_url" value="https://www.cobbllc.net/booking.html">
+            <input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="booking-first">First name *</label>
+                <input id="booking-first" name="first_name" type="text" autocomplete="given-name" required>
+              </div>
+              <div class="field">
+                <label for="booking-last">Last name *</label>
+                <input id="booking-last" name="last_name" type="text" autocomplete="family-name" required>
+              </div>
+              <div class="field">
+                <label for="booking-email">Email *</label>
+                <input id="booking-email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="booking-phone">Phone <span class="optional">(optional)</span></label>
+                <input id="booking-phone" name="phone" type="tel" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="booking-org">Organization *</label>
+                <input id="booking-org" name="organization" type="text" autocomplete="organization" required>
+              </div>
+              <div class="field">
+                <label for="booking-role">Your role</label>
+                <input id="booking-role" name="role" type="text" autocomplete="organization-title" placeholder="For example: principal or team lead">
+              </div>
+              <div class="field field--full">
+                <label for="booking-interest">Training interest *</label>
+                <select id="booking-interest" name="training_interest" required>
+                  <option value="" selected disabled>Choose the closest fit</option>
+                  <option>Leadership &amp; executive development</option>
+                  <option>Executive coaching</option>
+                  <option>Team development &amp; workshops</option>
+                  <option>Behavior management &amp; intervention</option>
+                  <option>Fine Arts</option>
+                  <option>Special Populations</option>
+                  <option>Fine Arts Integration</option>
+                  <option>Custom training for our organization</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="booking-audience">Who is this for?</label>
+                <select id="booking-audience" name="audience">
+                  <option value="" selected disabled>Choose an audience</option>
+                  <option>K-12 school or district</option>
+                  <option>Non-profit or community organization</option>
+                  <option>Private company or industry</option>
+                  <option>Individual leader or professional</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="booking-format">Preferred format</label>
+                <select id="booking-format" name="format">
+                  <option value="" selected disabled>Choose a format</option>
+                  <option>In-person</option>
+                  <option>Virtual</option>
+                  <option>Hybrid</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="booking-timeframe">Preferred timeframe</label>
+                <select id="booking-timeframe" name="timeframe">
+                  <option value="" selected disabled>Choose a timeframe</option>
+                  <option>As soon as possible</option>
+                  <option>Within 1 to 3 months</option>
+                  <option>Within 3 to 6 months</option>
+                  <option>More than 6 months away</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="booking-message">What would you like to achieve? *</label>
+                <textarea id="booking-message" name="message" required placeholder="Share the challenge, audience, group size, or any dates you have in mind."></textarea>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button class="btn btn--primary" type="submit">Send booking inquiry</button>
+              <p class="form-note">Your message goes to bransoncobb@cobbllc.net. We will reply by email.</p>
+            </div>
+            <div class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Cobb Strategic Leadership and Behavior Services home">
+        <img class="brand-logo" src="assets/cobb-logo.svg" width="970" height="628" alt="Cobb Strategic — Leadership &amp; Behavior Solutions LLC">
+      </a>
+          <p>Leadership development, behavior consulting, and practical training for schools, non-profits, private industry, and individual leaders. Based in Texas: in-person training across Texas, virtual sessions anywhere.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About the team</a></li>
+            <li><a href="booking.html">Book a training</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Trainings</h3>
+          <ul>
+            <li><a href="leadership-development.html">Leadership &amp; executive development</a></li>
+            <li><a href="executive-coaching.html">Executive coaching</a></li>
+            <li><a href="team-development.html">Team development &amp; workshops</a></li>
+            <li><a href="behavior-management.html">Behavior management &amp; intervention</a></li>
+            <li><a href="custom-training.html">Custom training</a></li>
+            <li><a href="fine-arts.html">Fine Arts</a></li>
+            <li><a href="special-populations.html">Special Populations</a></li>
+            <li><a href="fine-arts-integration.html">Fine Arts Integration</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:bransoncobb@cobbllc.net">bransoncobb@cobbllc.net</a></li>
+            <li><a href="booking.html">Booking inquiry</a></li>
+            <li><a href="contact.html">Send a message</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cobb Strategic Leadership &amp; Behavior Services LLC. All rights reserved.</p>
+        <p>Lead Strategically. Transform Intentionally.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
